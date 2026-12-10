@@ -1,0 +1,51 @@
+wid,domain_only,ref_violated
+W000,False,
+W001,False,
+W002,False,x[0] == 12
+W003,True,"domain: marks[3] in [0,100] but witness=959 | domain: marks[4] in [0,100] but witness=967 | domain: marks[5] in [0,100] but witness=978 | domain: marks[6] in [0,100] but witness=985 | domain: marks[7] in [0,100] but witness=991 | domain: marks[8] in [0,100] but witness=995 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W004,False,~BV0 | ~BV7 | ~BV15 | ~BV22 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W005,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W006,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W007,True,"domain: IV9 in [4,10] but witness=11"
+W008,False,~BV0 | ~BV1 | ~BV3 | ~BV7 | ~BV10 | ~BV15 | ~BV22 | ~BV27 | ~BV36 | ~BV55 | ~BV60 | ~BV63
+W009,True,"domain: IV9 in [4,10] but witness=11"
+W010,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W011,True,"domain: IV8 in [4,10] but witness=11"
+W012,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W013,True,"domain: IV8 in [4,10] but witness=11"
+W014,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W015,True,"domain: IV8 in [4,10] but witness=12"
+W016,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W017,False,x[0] == 12
+W018,True,"domain: x[2] in [0,99] but witness=100"
+W019,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W020,True,"domain: marks[5] in [0,100] but witness=957 | domain: marks[6] in [0,100] but witness=969 | domain: marks[7] in [0,100] but witness=983 | domain: marks[8] in [0,100] but witness=991 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W021,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W022,True,"domain: IV9 in [4,10] but witness=12"
+W023,True,"domain: marks[9] in [0,100] but witness=451 | domain: marks[9] in [0,100] but witness=451"
+W024,False,~BV0 | ~BV1 | ~BV6 | ~BV7 | ~BV10 | ~BV13 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV39 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W025,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W026,False,x[0] == 12
+W027,False,
+W028,False,
+W029,False,
+W030,False,
+W031,False,
+W032,False,
+W033,False,
+W034,False,
+W035,False,
+W036,False,
+W037,False,
+W038,False,
+W039,False,
+W040,False,
+W041,False,"(sum(x[0], x[11], x[10])) <= (triplet_sum)"
+W042,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,0] in [0,7] but witness=9"
+W043,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W044,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,1] in [0,7] but witness=9"
+W045,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W046,False,"(sum(layout[0,0], layout[0,1], layout[0,2], layout[0,3], layout[0,4], layout[0,5], layout[0,6]) == 9) and (sum(layout[1,0], layout[1,1], layout[1,2], layout[1,3], layout[1,4], layout[1,5], layout[1,6]) == 9)"
+W047,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W048,False,"(sum(x[7], x[6], x[5])) <= (triplet_sum)"
+W049,False,"(sum(x[8], x[7], x[6])) <= (triplet_sum)"

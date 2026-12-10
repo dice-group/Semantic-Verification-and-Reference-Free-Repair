@@ -1,0 +1,301 @@
+wid,q,variant,model,benchmark,is_opt,level,truth,label,share,abstain,correct,n_outputs,size_bin,domain_only,ref_violated
+W000,validity,P1,haiku,cpbench101,False,E2,VALID,INVALID,0.6666666666666666,False,False,12,11-50,False,
+W000,validity,P1,sonnet,cpbench101,False,E2,VALID,INVALID,0.6666666666666666,False,False,12,11-50,False,
+W000,validity,P2,haiku,cpbench101,False,E2,VALID,INVALID,0.6666666666666666,False,False,12,11-50,False,
+W000,validity,P2,sonnet,cpbench101,False,E2,VALID,INVALID,1.0,False,False,12,11-50,False,
+W000,validity,P3,haiku,cpbench101,False,E2,VALID,INVALID,0.6666666666666666,False,False,12,11-50,False,
+W000,validity,P3,sonnet,cpbench101,False,E2,VALID,ABSTAIN,0.6666666666666666,True,False,12,11-50,False,
+W001,validity,P1,haiku,cpbench101,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W001,validity,P1,sonnet,cpbench101,False,E2,VALID,INVALID,0.6666666666666666,False,False,12,11-50,False,
+W001,validity,P2,haiku,cpbench101,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W001,validity,P2,sonnet,cpbench101,False,E2,VALID,INVALID,0.6666666666666666,False,False,12,11-50,False,
+W001,validity,P3,haiku,cpbench101,False,E2,VALID,VALID,0.6666666666666666,False,True,12,11-50,False,
+W001,validity,P3,sonnet,cpbench101,False,E2,VALID,INVALID,1.0,False,False,12,11-50,False,
+W002,validity,P1,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,12,11-50,False,x[0] == 12
+W002,validity,P1,sonnet,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,12,11-50,False,x[0] == 12
+W002,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W002,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W002,validity,P3,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W002,validity,P3,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W003,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,11,11-50,True,"domain: marks[3] in [0,100] but witness=959 | domain: marks[4] in [0,100] but witness=967 | domain: marks[5] in [0,100] but witness=978 | domain: marks[6] in [0,100] but witness=985 | domain: marks[7] in [0,100] but witness=991 | domain: marks[8] in [0,100] but witness=995 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W003,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[3] in [0,100] but witness=959 | domain: marks[4] in [0,100] but witness=967 | domain: marks[5] in [0,100] but witness=978 | domain: marks[6] in [0,100] but witness=985 | domain: marks[7] in [0,100] but witness=991 | domain: marks[8] in [0,100] but witness=995 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W003,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[3] in [0,100] but witness=959 | domain: marks[4] in [0,100] but witness=967 | domain: marks[5] in [0,100] but witness=978 | domain: marks[6] in [0,100] but witness=985 | domain: marks[7] in [0,100] but witness=991 | domain: marks[8] in [0,100] but witness=995 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W003,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[3] in [0,100] but witness=959 | domain: marks[4] in [0,100] but witness=967 | domain: marks[5] in [0,100] but witness=978 | domain: marks[6] in [0,100] but witness=985 | domain: marks[7] in [0,100] but witness=991 | domain: marks[8] in [0,100] but witness=995 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W003,validity,P3,haiku,cpbench101,True,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,11,11-50,True,"domain: marks[3] in [0,100] but witness=959 | domain: marks[4] in [0,100] but witness=967 | domain: marks[5] in [0,100] but witness=978 | domain: marks[6] in [0,100] but witness=985 | domain: marks[7] in [0,100] but witness=991 | domain: marks[8] in [0,100] but witness=995 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W003,validity,P3,sonnet,cpbench101,True,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,11,11-50,True,"domain: marks[3] in [0,100] but witness=959 | domain: marks[4] in [0,100] but witness=967 | domain: marks[5] in [0,100] but witness=978 | domain: marks[6] in [0,100] but witness=985 | domain: marks[7] in [0,100] but witness=991 | domain: marks[8] in [0,100] but witness=995 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W004,validity,P1,haiku,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,64,>50,False,~BV0 | ~BV7 | ~BV15 | ~BV22 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W004,validity,P1,sonnet,cpbench101,False,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,64,>50,False,~BV0 | ~BV7 | ~BV15 | ~BV22 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W004,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,64,>50,False,~BV0 | ~BV7 | ~BV15 | ~BV22 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W004,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,64,>50,False,~BV0 | ~BV7 | ~BV15 | ~BV22 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W004,validity,P3,haiku,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,64,>50,False,~BV0 | ~BV7 | ~BV15 | ~BV22 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W004,validity,P3,sonnet,cpbench101,False,E2,INVALID,ABSTAIN,1.0,True,False,64,>50,False,~BV0 | ~BV7 | ~BV15 | ~BV22 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W005,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W005,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W005,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W005,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W005,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W005,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W006,validity,P1,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W006,validity,P1,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W006,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W006,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W006,validity,P3,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W006,validity,P3,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W007,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W007,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W007,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W007,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W007,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W007,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W008,validity,P1,haiku,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,64,>50,False,~BV0 | ~BV1 | ~BV3 | ~BV7 | ~BV10 | ~BV15 | ~BV22 | ~BV27 | ~BV36 | ~BV55 | ~BV60 | ~BV63
+W008,validity,P1,sonnet,cpbench101,False,E2,INVALID,ABSTAIN,1.0,True,False,64,>50,False,~BV0 | ~BV1 | ~BV3 | ~BV7 | ~BV10 | ~BV15 | ~BV22 | ~BV27 | ~BV36 | ~BV55 | ~BV60 | ~BV63
+W008,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,64,>50,False,~BV0 | ~BV1 | ~BV3 | ~BV7 | ~BV10 | ~BV15 | ~BV22 | ~BV27 | ~BV36 | ~BV55 | ~BV60 | ~BV63
+W008,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,64,>50,False,~BV0 | ~BV1 | ~BV3 | ~BV7 | ~BV10 | ~BV15 | ~BV22 | ~BV27 | ~BV36 | ~BV55 | ~BV60 | ~BV63
+W008,validity,P3,haiku,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,64,>50,False,~BV0 | ~BV1 | ~BV3 | ~BV7 | ~BV10 | ~BV15 | ~BV22 | ~BV27 | ~BV36 | ~BV55 | ~BV60 | ~BV63
+W008,validity,P3,sonnet,cpbench101,False,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,64,>50,False,~BV0 | ~BV1 | ~BV3 | ~BV7 | ~BV10 | ~BV15 | ~BV22 | ~BV27 | ~BV36 | ~BV55 | ~BV60 | ~BV63
+W009,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W009,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W009,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W009,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W009,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W009,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=11"
+W010,validity,P1,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W010,validity,P1,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W010,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W010,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W010,validity,P3,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W010,validity,P3,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W011,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W011,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W011,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W011,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W011,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W011,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W012,validity,P1,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W012,validity,P1,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W012,validity,P2,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W012,validity,P2,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W012,validity,P3,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W012,validity,P3,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W013,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W013,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W013,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W013,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W013,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W013,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=11"
+W014,validity,P1,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W014,validity,P1,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W014,validity,P2,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W014,validity,P2,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W014,validity,P3,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W014,validity,P3,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W015,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=12"
+W015,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=12"
+W015,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=12"
+W015,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=12"
+W015,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=12"
+W015,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV8 in [4,10] but witness=12"
+W016,validity,P1,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W016,validity,P1,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W016,validity,P2,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W016,validity,P2,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W016,validity,P3,haiku,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W016,validity,P3,sonnet,cpbench101,False,E2,INVALID,VALID,1.0,False,False,5,1-10,True,"domain: x[3] in [1,8] but witness=0 | domain: x[4] in [1,8] but witness=0"
+W017,validity,P1,haiku,cpbench101,False,E2,INVALID,VALID,0.6666666666666666,False,False,12,11-50,False,x[0] == 12
+W017,validity,P1,sonnet,cpbench101,False,E2,INVALID,VALID,0.6666666666666666,False,False,12,11-50,False,x[0] == 12
+W017,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W017,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W017,validity,P3,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W017,validity,P3,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W018,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,True,"domain: x[2] in [0,99] but witness=100"
+W018,validity,P1,sonnet,cpbench101,True,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,6,1-10,True,"domain: x[2] in [0,99] but witness=100"
+W018,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,6,1-10,True,"domain: x[2] in [0,99] but witness=100"
+W018,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,True,"domain: x[2] in [0,99] but witness=100"
+W018,validity,P3,haiku,cpbench101,True,E2,INVALID,INVALID,1.0,False,True,6,1-10,True,"domain: x[2] in [0,99] but witness=100"
+W018,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,True,"domain: x[2] in [0,99] but witness=100"
+W019,validity,P1,haiku,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W019,validity,P1,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W019,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W019,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W019,validity,P3,haiku,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W019,validity,P3,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W020,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,11,11-50,True,"domain: marks[5] in [0,100] but witness=957 | domain: marks[6] in [0,100] but witness=969 | domain: marks[7] in [0,100] but witness=983 | domain: marks[8] in [0,100] but witness=991 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W020,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[5] in [0,100] but witness=957 | domain: marks[6] in [0,100] but witness=969 | domain: marks[7] in [0,100] but witness=983 | domain: marks[8] in [0,100] but witness=991 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W020,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,11,11-50,True,"domain: marks[5] in [0,100] but witness=957 | domain: marks[6] in [0,100] but witness=969 | domain: marks[7] in [0,100] but witness=983 | domain: marks[8] in [0,100] but witness=991 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W020,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[5] in [0,100] but witness=957 | domain: marks[6] in [0,100] but witness=969 | domain: marks[7] in [0,100] but witness=983 | domain: marks[8] in [0,100] but witness=991 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W020,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,11,11-50,True,"domain: marks[5] in [0,100] but witness=957 | domain: marks[6] in [0,100] but witness=969 | domain: marks[7] in [0,100] but witness=983 | domain: marks[8] in [0,100] but witness=991 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W020,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,11,11-50,True,"domain: marks[5] in [0,100] but witness=957 | domain: marks[6] in [0,100] but witness=969 | domain: marks[7] in [0,100] but witness=983 | domain: marks[8] in [0,100] but witness=991 | domain: marks[9] in [0,100] but witness=1000 | domain: marks[9] in [0,100] but witness=1000"
+W021,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W021,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W021,validity,P2,haiku,cpbench101,True,E2,INVALID,INVALID,0.6666666666666666,False,True,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W021,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W021,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W021,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W022,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=12"
+W022,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=12"
+W022,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=12"
+W022,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=12"
+W022,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=12"
+W022,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,10,1-10,True,"domain: IV9 in [4,10] but witness=12"
+W023,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,11,11-50,True,"domain: marks[9] in [0,100] but witness=451 | domain: marks[9] in [0,100] but witness=451"
+W023,validity,P1,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[9] in [0,100] but witness=451 | domain: marks[9] in [0,100] but witness=451"
+W023,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[9] in [0,100] but witness=451 | domain: marks[9] in [0,100] but witness=451"
+W023,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[9] in [0,100] but witness=451 | domain: marks[9] in [0,100] but witness=451"
+W023,validity,P3,haiku,cpbench101,True,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,11,11-50,True,"domain: marks[9] in [0,100] but witness=451 | domain: marks[9] in [0,100] but witness=451"
+W023,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,11,11-50,True,"domain: marks[9] in [0,100] but witness=451 | domain: marks[9] in [0,100] but witness=451"
+W024,validity,P1,haiku,cpbench101,False,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,64,>50,False,~BV0 | ~BV1 | ~BV6 | ~BV7 | ~BV10 | ~BV13 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV39 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W024,validity,P1,sonnet,cpbench101,False,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,64,>50,False,~BV0 | ~BV1 | ~BV6 | ~BV7 | ~BV10 | ~BV13 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV39 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W024,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,0.6666666666666666,False,True,64,>50,False,~BV0 | ~BV1 | ~BV6 | ~BV7 | ~BV10 | ~BV13 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV39 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W024,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,64,>50,False,~BV0 | ~BV1 | ~BV6 | ~BV7 | ~BV10 | ~BV13 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV39 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W024,validity,P3,haiku,cpbench101,False,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,64,>50,False,~BV0 | ~BV1 | ~BV6 | ~BV7 | ~BV10 | ~BV13 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV39 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W024,validity,P3,sonnet,cpbench101,False,E2,INVALID,ABSTAIN,0.6666666666666666,True,False,64,>50,False,~BV0 | ~BV1 | ~BV6 | ~BV7 | ~BV10 | ~BV13 | ~BV25 | ~BV27 | ~BV32 | ~BV36 | ~BV39 | ~BV51 | ~BV55 | ~BV60 | ~BV63
+W025,validity,P1,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W025,validity,P1,sonnet,cpbench101,True,E2,INVALID,INVALID,1.0,False,True,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W025,validity,P2,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W025,validity,P2,sonnet,cpbench101,True,E2,INVALID,VALID,0.6666666666666666,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W025,validity,P3,haiku,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W025,validity,P3,sonnet,cpbench101,True,E2,INVALID,VALID,1.0,False,False,6,1-10,False,"(score) == (sum([16, 17, 23, 24, 39, 40] * [hits[0], hits[1], hits[2], hits[3], hits[4], hits[5]]))"
+W026,validity,P1,haiku,cpbench101,False,E2,INVALID,VALID,0.6666666666666666,False,False,12,11-50,False,x[0] == 12
+W026,validity,P1,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W026,validity,P2,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W026,validity,P2,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W026,validity,P3,haiku,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W026,validity,P3,sonnet,cpbench101,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,x[0] == 12
+W027,validity,P1,haiku,dcpbench_open,False,E2,VALID,ABSTAIN,0.6666666666666666,True,False,36,11-50,False,
+W027,validity,P1,sonnet,dcpbench_open,False,E2,VALID,ABSTAIN,0.6666666666666666,True,False,36,11-50,False,
+W027,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,36,11-50,False,
+W027,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,36,11-50,False,
+W027,validity,P3,haiku,dcpbench_open,False,E2,VALID,ABSTAIN,0.6666666666666666,True,False,36,11-50,False,
+W027,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,36,11-50,False,
+W028,validity,P1,haiku,dcpbench_open,True,E2,VALID,INVALID,0.6666666666666666,False,False,6,1-10,False,
+W028,validity,P1,sonnet,dcpbench_open,True,E2,VALID,VALID,1.0,False,True,6,1-10,False,
+W028,validity,P2,haiku,dcpbench_open,True,E2,VALID,INVALID,0.6666666666666666,False,False,6,1-10,False,
+W028,validity,P2,sonnet,dcpbench_open,True,E2,VALID,VALID,0.6666666666666666,False,True,6,1-10,False,
+W028,validity,P3,haiku,dcpbench_open,True,E2,VALID,INVALID,0.6666666666666666,False,False,6,1-10,False,
+W028,validity,P3,sonnet,dcpbench_open,True,E2,VALID,INVALID,0.6666666666666666,False,False,6,1-10,False,
+W029,validity,P1,haiku,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,4,1-10,False,
+W029,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W029,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,4,1-10,False,
+W029,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W029,validity,P3,haiku,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,4,1-10,False,
+W029,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W030,validity,P1,haiku,dcpbench_open,True,E2,VALID,INVALID,1.0,False,False,6,1-10,False,
+W030,validity,P1,sonnet,dcpbench_open,True,E2,VALID,VALID,1.0,False,True,6,1-10,False,
+W030,validity,P2,haiku,dcpbench_open,True,E2,VALID,INVALID,0.6666666666666666,False,False,6,1-10,False,
+W030,validity,P2,sonnet,dcpbench_open,True,E2,VALID,INVALID,0.6666666666666666,False,False,6,1-10,False,
+W030,validity,P3,haiku,dcpbench_open,True,E2,VALID,INVALID,0.6666666666666666,False,False,6,1-10,False,
+W030,validity,P3,sonnet,dcpbench_open,True,E2,VALID,INVALID,1.0,False,False,6,1-10,False,
+W031,validity,P1,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W031,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W031,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,4,1-10,False,
+W031,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W031,validity,P3,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W031,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W032,validity,P1,haiku,dcpbench_open,True,E2,VALID,VALID,0.6666666666666666,False,True,6,1-10,False,
+W032,validity,P1,sonnet,dcpbench_open,True,E2,VALID,VALID,1.0,False,True,6,1-10,False,
+W032,validity,P2,haiku,dcpbench_open,True,E2,VALID,INVALID,1.0,False,False,6,1-10,False,
+W032,validity,P2,sonnet,dcpbench_open,True,E2,VALID,INVALID,0.6666666666666666,False,False,6,1-10,False,
+W032,validity,P3,haiku,dcpbench_open,True,E2,VALID,ABSTAIN,0.6666666666666666,True,False,6,1-10,False,
+W032,validity,P3,sonnet,dcpbench_open,True,E2,VALID,INVALID,1.0,False,False,6,1-10,False,
+W033,validity,P1,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W033,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W033,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W033,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W033,validity,P3,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W033,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W034,validity,P1,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W034,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W034,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,4,1-10,False,
+W034,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W034,validity,P3,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W034,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W035,validity,P1,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W035,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W035,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W035,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W035,validity,P3,haiku,dcpbench_open,False,E2,VALID,VALID,0.6666666666666666,False,True,4,1-10,False,
+W035,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,4,1-10,False,
+W036,validity,P1,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W036,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W036,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W036,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W036,validity,P3,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W036,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W037,validity,P1,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W037,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W037,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W037,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W037,validity,P3,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W037,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W038,validity,P1,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W038,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W038,validity,P2,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W038,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W038,validity,P3,haiku,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W038,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,12,11-50,False,
+W039,validity,P1,haiku,dcpbench_open,False,E2,VALID,ABSTAIN,1.0,True,False,36,11-50,False,
+W039,validity,P1,sonnet,dcpbench_open,False,E2,VALID,ABSTAIN,0.6666666666666666,True,False,36,11-50,False,
+W039,validity,P2,haiku,dcpbench_open,False,E2,VALID,INVALID,1.0,False,False,36,11-50,False,
+W039,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,36,11-50,False,
+W039,validity,P3,haiku,dcpbench_open,False,E2,VALID,INVALID,0.6666666666666666,False,False,36,11-50,False,
+W039,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,36,11-50,False,
+W040,validity,P1,haiku,dcpbench_open,False,E2,VALID,ABSTAIN,0.3333333333333333,True,False,36,11-50,False,
+W040,validity,P1,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,36,11-50,False,
+W040,validity,P2,haiku,dcpbench_open,False,E2,VALID,INVALID,0.6666666666666666,False,False,36,11-50,False,
+W040,validity,P2,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,36,11-50,False,
+W040,validity,P3,haiku,dcpbench_open,False,E2,VALID,INVALID,0.6666666666666666,False,False,36,11-50,False,
+W040,validity,P3,sonnet,dcpbench_open,False,E2,VALID,VALID,1.0,False,True,36,11-50,False,
+W041,validity,P1,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[0], x[11], x[10])) <= (triplet_sum)"
+W041,validity,P1,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[0], x[11], x[10])) <= (triplet_sum)"
+W041,validity,P2,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[0], x[11], x[10])) <= (triplet_sum)"
+W041,validity,P2,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[0], x[11], x[10])) <= (triplet_sum)"
+W041,validity,P3,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[0], x[11], x[10])) <= (triplet_sum)"
+W041,validity,P3,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[0], x[11], x[10])) <= (triplet_sum)"
+W042,validity,P1,haiku,dcpbench_open,True,E2,INVALID,VALID,1.0,False,False,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,0] in [0,7] but witness=9"
+W042,validity,P1,sonnet,dcpbench_open,True,E2,INVALID,VALID,1.0,False,False,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,0] in [0,7] but witness=9"
+W042,validity,P2,haiku,dcpbench_open,True,E2,INVALID,VALID,1.0,False,False,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,0] in [0,7] but witness=9"
+W042,validity,P2,sonnet,dcpbench_open,True,E2,INVALID,INVALID,0.6666666666666666,False,True,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,0] in [0,7] but witness=9"
+W042,validity,P3,haiku,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,0] in [0,7] but witness=9"
+W042,validity,P3,sonnet,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,0] in [0,7] but witness=9"
+W043,validity,P1,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W043,validity,P1,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W043,validity,P2,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W043,validity,P2,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W043,validity,P3,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W043,validity,P3,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[2] in [0,27] but witness=45"
+W044,validity,P1,haiku,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,1] in [0,7] but witness=9"
+W044,validity,P1,sonnet,dcpbench_open,True,E2,INVALID,VALID,1.0,False,False,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,1] in [0,7] but witness=9"
+W044,validity,P2,haiku,dcpbench_open,True,E2,INVALID,VALID,1.0,False,False,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,1] in [0,7] but witness=9"
+W044,validity,P2,sonnet,dcpbench_open,True,E2,INVALID,INVALID,0.6666666666666666,False,True,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,1] in [0,7] but witness=9"
+W044,validity,P3,haiku,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,1] in [0,7] but witness=9"
+W044,validity,P3,sonnet,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,True,"domain: production[1] in [1,1100] but witness=0 | domain: layout[1,1] in [0,7] but witness=9"
+W045,validity,P1,haiku,dcpbench_open,False,E2,INVALID,INVALID,0.6666666666666666,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W045,validity,P1,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W045,validity,P2,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W045,validity,P2,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W045,validity,P3,haiku,dcpbench_open,False,E2,INVALID,INVALID,0.6666666666666666,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W045,validity,P3,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[3] in [0,27] but witness=38"
+W046,validity,P1,haiku,dcpbench_open,True,E2,INVALID,VALID,1.0,False,False,16,11-50,False,"(sum(layout[0,0], layout[0,1], layout[0,2], layout[0,3], layout[0,4], layout[0,5], layout[0,6]) == 9) and (sum(layout[1,0], layout[1,1], layout[1,2], layout[1,3], layout[1,4], layout[1,5], layout[1,6]) == 9)"
+W046,validity,P1,sonnet,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,False,"(sum(layout[0,0], layout[0,1], layout[0,2], layout[0,3], layout[0,4], layout[0,5], layout[0,6]) == 9) and (sum(layout[1,0], layout[1,1], layout[1,2], layout[1,3], layout[1,4], layout[1,5], layout[1,6]) == 9)"
+W046,validity,P2,haiku,dcpbench_open,True,E2,INVALID,VALID,0.6666666666666666,False,False,16,11-50,False,"(sum(layout[0,0], layout[0,1], layout[0,2], layout[0,3], layout[0,4], layout[0,5], layout[0,6]) == 9) and (sum(layout[1,0], layout[1,1], layout[1,2], layout[1,3], layout[1,4], layout[1,5], layout[1,6]) == 9)"
+W046,validity,P2,sonnet,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,False,"(sum(layout[0,0], layout[0,1], layout[0,2], layout[0,3], layout[0,4], layout[0,5], layout[0,6]) == 9) and (sum(layout[1,0], layout[1,1], layout[1,2], layout[1,3], layout[1,4], layout[1,5], layout[1,6]) == 9)"
+W046,validity,P3,haiku,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,False,"(sum(layout[0,0], layout[0,1], layout[0,2], layout[0,3], layout[0,4], layout[0,5], layout[0,6]) == 9) and (sum(layout[1,0], layout[1,1], layout[1,2], layout[1,3], layout[1,4], layout[1,5], layout[1,6]) == 9)"
+W046,validity,P3,sonnet,dcpbench_open,True,E2,INVALID,INVALID,1.0,False,True,16,11-50,False,"(sum(layout[0,0], layout[0,1], layout[0,2], layout[0,3], layout[0,4], layout[0,5], layout[0,6]) == 9) and (sum(layout[1,0], layout[1,1], layout[1,2], layout[1,3], layout[1,4], layout[1,5], layout[1,6]) == 9)"
+W047,validity,P1,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W047,validity,P1,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W047,validity,P2,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W047,validity,P2,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W047,validity,P3,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W047,validity,P3,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,29,11-50,True,"domain: s[0] in [0,27] but witness=300 | domain: s[1] in [0,27] but witness=43"
+W048,validity,P1,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[7], x[6], x[5])) <= (triplet_sum)"
+W048,validity,P1,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[7], x[6], x[5])) <= (triplet_sum)"
+W048,validity,P2,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[7], x[6], x[5])) <= (triplet_sum)"
+W048,validity,P2,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[7], x[6], x[5])) <= (triplet_sum)"
+W048,validity,P3,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[7], x[6], x[5])) <= (triplet_sum)"
+W048,validity,P3,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[7], x[6], x[5])) <= (triplet_sum)"
+W049,validity,P1,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[8], x[7], x[6])) <= (triplet_sum)"
+W049,validity,P1,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[8], x[7], x[6])) <= (triplet_sum)"
+W049,validity,P2,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[8], x[7], x[6])) <= (triplet_sum)"
+W049,validity,P2,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[8], x[7], x[6])) <= (triplet_sum)"
+W049,validity,P3,haiku,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[8], x[7], x[6])) <= (triplet_sum)"
+W049,validity,P3,sonnet,dcpbench_open,False,E2,INVALID,INVALID,1.0,False,True,12,11-50,False,"(sum(x[8], x[7], x[6])) <= (triplet_sum)"

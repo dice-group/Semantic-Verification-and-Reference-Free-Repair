@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "annotators": [
+    "bill",
+    "colleague"
+  ],
+  "n_labelled": 130,
+  "n_double": 130,
+  "kappa": 0.4036697247706422,
+  "n_disagree": 40,
+  "adjudication": "disagreements resolved by bill",
+  "label_counts": {
+    "spurious": {
+      "candidate_error": 62,
+      "equivalent_after_all": 38
+    },
+    "control": {
+      "equivalent_after_all": 28,
+      "candidate_error": 2
+    }
+  },
+  "control_flagged_rate": 0.06666666666666667,
+  "harness_bug_rate": 0.0,
+  "candidate_error_share_by_benchmark": {
+    "cpbench101": 0.725,
+    "dcpbench_open": 0.7105263157894737,
+    "folio": 0.45454545454545453,
+    "proverqa_hard": 0.09090909090909091
+  },
+  "reference_errors": []
+}

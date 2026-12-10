@@ -1,0 +1,25 @@
+subset,variant,model,n,abstention,acc_decided
+all,P1,haiku,50.0,0.08,0.4782608695652174
+all,P1,sonnet,50.0,0.12,0.5681818181818182
+all,P2,haiku,50.0,0.0,0.52
+all,P2,sonnet,50.0,0.0,0.6
+all,P3,haiku,50.0,0.1,0.6
+all,P3,sonnet,50.0,0.1,0.5777777777777777
+excl. domain-only truth,P1,haiku,29.0,0.13793103448275862,0.6
+excl. domain-only truth,P1,sonnet,29.0,0.1724137931034483,0.7916666666666666
+excl. domain-only truth,P2,haiku,29.0,0.0,0.6896551724137931
+excl. domain-only truth,P2,sonnet,29.0,0.0,0.7586206896551724
+excl. domain-only truth,P3,haiku,29.0,0.10344827586206896,0.6923076923076923
+excl. domain-only truth,P3,sonnet,29.0,0.13793103448275862,0.72
+"satisfaction, excl. domain-only",P1,haiku,22.0,0.18181818181818182,0.7777777777777778
+"satisfaction, excl. domain-only",P1,sonnet,22.0,0.22727272727272727,0.8235294117647058
+"satisfaction, excl. domain-only",P2,haiku,22.0,0.0,0.8636363636363636
+"satisfaction, excl. domain-only",P2,sonnet,22.0,0.0,0.9090909090909091
+"satisfaction, excl. domain-only",P3,haiku,22.0,0.09090909090909091,0.85
+"satisfaction, excl. domain-only",P3,sonnet,22.0,0.18181818181818182,0.9444444444444444
+"optimisation, excl. domain-only",P1,haiku,7.0,0.0,0.14285714285714285
+"optimisation, excl. domain-only",P1,sonnet,7.0,0.0,0.7142857142857143
+"optimisation, excl. domain-only",P2,haiku,7.0,0.0,0.14285714285714285
+"optimisation, excl. domain-only",P2,sonnet,7.0,0.0,0.2857142857142857
+"optimisation, excl. domain-only",P3,haiku,7.0,0.14285714285714285,0.16666666666666666
+"optimisation, excl. domain-only",P3,sonnet,7.0,0.0,0.14285714285714285

@@ -1,0 +1,71 @@
+budget:
+  max_usd_total: 150          # hard stop; abort runs that would exceed it
+  max_usd_per_phase: 40
+  confirm_above_usd: 20       # GATE: ask before any single run whose estimated cost exceeds this
+models:                       # litellm model strings; edit to what the keys give access to
+  - id: haiku
+    litellm: anthropic/claude-haiku-4-5
+  - id: sonnet
+    litellm: anthropic/claude-sonnet-4-6
+  - id: gpt5                  # added after Phase 5 (decisions.md D17); OpenAI reasoning model
+    litellm: openai/gpt-5
+    reasoning_effort: low      # provider default is medium; low chosen for the per-phase budget cap (D17)
+  - id: qwen_coder
+    litellm: qwen3.6-27b-fp8
+    api_base: ${VLLM_BASE_URL}
+    enabled: false
+  - id: qwen38                # exploratory, outside the paper's scope (decisions.md D24)
+    litellm: qwen3.8-27b-fp8
+    api_base: https://dice-llm-api.cs.uni-paderborn.de/v1
+    api_key_env: DICE_LLM_API_KEY
+    enable_thinking: false
+    rpm_limit: 5              # key limit enforced by the endpoint (x-litellm-key-rpm-limit)
+    zero_cost: true           # university self-hosted endpoint; no metered per-token charge
+    exploratory: true         # excluded from make_results / paper numbers
+    enabled: false
+  - id: sonnet55              # university AI Gateway; exploratory model comparison
+    litellm: anthropic.claude-sonnet-5-5
+    api_base: ${AI_GATEWAY_API_BASE}
+    api_key_env: AI_GATEWAY_API_KEY
+    input_usd_per_million: 2.0
+    output_usd_per_million: 10.0
+    rpm_limit: 30             # conservative guess; gateway limit unknown
+    exploratory: true
+    enabled: false
+  - id: haiku55               # university AI Gateway; exploratory model comparison
+    litellm: anthropic.claude-haiku-5-5
+    api_base: ${AI_GATEWAY_API_BASE}
+    api_key_env: AI_GATEWAY_API_KEY
+    input_usd_per_million: 0.1
+    output_usd_per_million: 0.5
+    exploratory: true
+    enabled: false
+  - id: qwen38_gateway        # university AI Gateway; distinct from the DICE-hosted qwen38 entry
+    litellm: hs-de.qwen3.8-27b
+    api_base: ${AI_GATEWAY_API_BASE}
+    api_key_env: AI_GATEWAY_API_KEY
+    zero_cost: true
+    exploratory: true
+    enabled: false
+  - id: gemma4                # university AI Gateway; exploratory model comparison
+    litellm: gwdg.gemma-4-31b-it
+    api_base: ${AI_GATEWAY_API_BASE}
+    api_key_env: AI_GATEWAY_API_KEY
+    zero_cost: true
+    exploratory: true
+    enabled: false
+probe_formalizer: sonnet55    # university gateway Sonnet 5.5 (exploratory deviation; Phase 2 noise floor used direct `sonnet`)
+sampling:
+  temperature: 0.0            # zero-shot and repair calls
+  runs_per_config: 3          # independent runs (seeds 2027, 2028, 2029)
+solver:
+  timeout_s: 30
+  enum_solution_limit: 20000
+  enum_timeout_s: 300
+benchmarks:
+  cpbench101: true
+  dcpbench_open: true
+  folio: true
+  proverqa_hard: true
+  planetarium: false          # optional control (Phase 8)
+pipelines: [zero_shot, llm_diag, cover_td, drago]

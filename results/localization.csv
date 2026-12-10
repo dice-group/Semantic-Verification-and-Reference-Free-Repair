@@ -1,0 +1,4 @@
+detector,n,loc_accuracy,loc_precision
+drago,4,0.0,0.0
+llm_diag,2,1.0,0.1213235294117647
+cover_td,7,0.8571428571428571,0.8571428571428571

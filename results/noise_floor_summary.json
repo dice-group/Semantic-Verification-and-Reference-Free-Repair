@@ -1,0 +1,17 @@
+{
+  "n_stories": 71,
+  "n_probes": 189,
+  "n_conclusive": 173,
+  "n_needs_new_symbol": 16,
+  "n_inconclusive_other": 0,
+  "n_errors": 1,
+  "error_rate": 0.005780346820809248,
+  "error_rate_by_gold": {
+    "True": 0.016129032258064516,
+    "False": 0.0,
+    "Uncertain": 0.0
+  },
+  "story_level_false_alarm": 0.014084507042253521,
+  "item_level_false_alarm": 0.011428571428571429,
+  "n_items_with_conclusive_sibling": 175
+}

@@ -1,0 +1,11 @@
+benchmark,instance_id,defect,source,status
+cpbench101,csplib__csplib_001_car_sequencing,"Reference checks capacity windows with range(n_cars - per_slots[o]) and skips the last window; correct candidates appear over-constrained",agent quick audit (Phase 3),provisional - pending audit
+cpbench101,aplai_course__clock_triplets,"Reference contains a symmetry-breaking constraint (x[1] > x[11]) not licensed by the statement",agent quick audit (Phase 3),provisional - pending audit
+cpbench101,hakan_examples__candies,"Reference prints key x that the print request does not ask for",D10,confirmed
+cpbench101,hakan_examples__capital_budget,"Reference prints key z that the print request does not ask for",D10,confirmed
+cpbench101,csplib__csplib_028_bibd,"Reference crashes under CPMpy 1.1 (lex encoding broadcast error)",D5,confirmed
+cpbench101,csplib__csplib_033_word_design,"Reference crashes under CPMpy 1.1 (lex encoding broadcast error)",D5,confirmed
+cpbench101,csplib__csplib_050_diamond_free,"Reference crashes under CPMpy 1.1 (lex encoding broadcast error)",D5,confirmed
+cpbench101,csplib__csplib_012_nonogram,"Reference builds a raw OR-Tools solver, not a cpmpy.Model",D5,confirmed
+folio,story_368,"Curated gold premises are unsatisfiable; gold labels hold only by explosion",D3,confirmed
+folio,story_435,"Curated gold premises are unsatisfiable (WorkIn(james, lab) and its negation)",D3,confirmed

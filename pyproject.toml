@@ -1,0 +1,36 @@
+[project]
+name = "rwm"
+version = "0.1.0"
+description = "Right Answer, Wrong Model: measuring spurious correctness in LLM-to-solver formalization"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "cpmpy",
+  "ortools",
+  "z3-solver",
+  "litellm",
+  "pydantic>=2",
+  "datasets",
+  "huggingface_hub",
+  "pandas",
+  "numpy",
+  "scipy",
+  "statsmodels",
+  "scikit-learn",
+  "matplotlib",
+  "pyyaml",
+  "python-dotenv",
+  "tenacity",
+  "tqdm",
+  "pytest",
+  "anthropic>=2.3.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rwm"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

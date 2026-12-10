@@ -1,0 +1,39 @@
+# Phase 9 (WARD.md) settings. Budget caps of config/experiment.yaml still apply.
+pilot:                        # Phase 9a, small version (30 items per benchmark; decisions.md D21)
+  n_items: 30
+  sample_seed: 2027
+  budget_usd: 15              # WARD.md §9.2 cap for 9a
+  w: 3                        # witnesses per disagreeing direction
+  solver:                     # overrides of experiment.yaml solver limits for pairwise checks
+    enum_timeout_s: 60
+  pair_wall_s: 1500
+  workers: 10
+  n_witnesses_per_benchmark: 30
+  prompt_variants: [P1, P2, P3]
+  vote_seeds: [2027, 2028, 2029]   # 3 samples per adjudicator (provider-default sampling, D9/D21)
+ward:                         # Phase 9b WARD loop (CSP). Adjudicator settings are fixed from the 9a pilot.
+  rounds: 3
+  w: 3
+  solver:
+    enum_timeout_s: 60
+  pair_wall_s: 1500
+  workers: 8
+  max_witnesses_per_item: 12
+  max_adjudications_per_item: 12
+  max_llm_calls_per_item: 6   # repair calls (adjudication votes are capped by max_adjudications_per_item)
+  max_repairs_per_round: 2
+  max_patch_lines: 12
+  collateral_c: 2
+  adjudicator:
+    model: sonnet
+    variant: P2                # best 9a configuration (results/phase9a/adjudication.csv)
+    vote_seeds: [2027, 2028, 2029]
+  adjudicator_by_target_model:
+    haiku55:
+      model: sonnet55          # university AI Gateway; gateway Haiku target
+    qwen38:
+      model: sonnet55          # university AI Gateway; inherits P2 and the three vote seeds
+    qwen38_gateway:
+      model: sonnet55
+    gemma4:
+      model: sonnet55          # university AI Gateway; gateway Gemma target
