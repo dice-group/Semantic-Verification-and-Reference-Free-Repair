@@ -244,6 +244,10 @@ The pools are:
 
 Full logs (witnesses, verdicts, patches, acceptance decisions) are written to `runs/ward/`.
 
+## Suplementary Material
+
+We report all additional results (` transition count`, `ranking`, `audit and benchmark defects`, `cost`) with the corresponding tables in `suplementary_material.pdf` file.
+
 
 ## Citation / References
 
